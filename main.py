@@ -1,12 +1,12 @@
-"""He Carried It Himself, version 1: the waiter pose.
+"""He Carried It Himself, version 2: the handprint (champion).
 
-Composition cluster: proud presentation. A tiny flour-dusted kitchen
-robot in a crooked chef hat and one oversized oven mitt presents a
-hilariously lopsided sourdough loaf on a tray like a fancy waiter,
-eyes closed in a blissful grin, one foot kicked up for balance. The
-loaf swells on one side and trails off flat on the other, and a puff
-of flour bursts beneath it: the triumph is clearly bigger than the
-baker.
+Composition cluster: triumphant lift. A tiny flour-dusted kitchen
+robot stands on tiptoe on a stool, holding a tray overhead with a
+sourdough loaf far bigger than itself, bulging lopsidedly to one
+side. A pale flour handprint is pressed into the crust, matching
+the handprints on the robot's cheeks; its chef hat slides off, one
+foot kicks up, and its huge eyes and open grin say it would carry
+the loaf all day. The evidence of the struggle is the trophy.
 
 The picture ships in this repository as entry.png (1024x1024, under
 1 MiB); this program writes it to the output directory unchanged, so
